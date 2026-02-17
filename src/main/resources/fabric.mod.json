@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "colombiancraft",
+	"version": "${version}",
+	"name": "Colombian Craft",
+	"description": "The Colombian Experience but in Minecraft",
+	"authors": [
+		"Tattuz"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/SebasTattuz/Colombian-Craft"
+	},
+	"license": "MIT",
+	"icon": "assets/colombiancraft/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.tattuz.colombiancraft.ColombianCraft"
+		],
+		"fabric-datagen": [
+			"net.tattuz.colombiancraft.ColombianCraftDataGenerator"
+		],
+		"client": [
+			"net.tattuz.colombiancraft.ColombianCraftClient"
+		]
+	},
+	"mixins": [
+		"colombiancraft.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
